@@ -1,0 +1,30 @@
+export const SORT_OPTIONS = {
+    SCORE: 'score',
+    NAME: 'name',
+    YEARS: 'years',
+    ACTIVITY: 'activity'
+};
+
+export const SCORE_WEIGHTS = {
+    YEARS_PARTICIPATED: 0.2,
+    RECENT_ACTIVITY: 0.25,
+    GITHUB_STARS: 0.15,
+    CONTRIBUTOR_COUNT: 0.15,
+    PROJECT_HEALTH: 0.25
+};
+
+export const ACTIVITY_THRESHOLDS = {
+    HIGHLY_ACTIVE: 30,
+    ACTIVE: 90,
+    MODERATELY_ACTIVE: 180,
+    LOW_ACTIVITY: 365
+};
+
+export const HTTP_STATUS = {
+    OK: 200,
+    CREATED: 201,
+    BAD_REQUEST: 400,
+    UNAUTHORIZED: 401,
+    NOT_FOUND: 404,
+    INTERNAL_SERVER_ERROR: 500
+};
